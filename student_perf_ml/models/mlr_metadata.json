@@ -1,0 +1,55 @@
+{
+  "target": "Grade6",
+  "feature_columns": [
+    "Gender",
+    "Age",
+    "Department",
+    "Attendance (%)",
+    "Study_Hours_per_Week",
+    "Participation_Score",
+    "Assignments_Avg",
+    "Quizzes_Avg",
+    "Midterm_Score",
+    "Final_Score",
+    "Projects_Score",
+    "Extracurricular_Activities",
+    "Internet_Access_at_Home",
+    "Parent_Education_Level",
+    "Family_Income_Level",
+    "Stress_Level (1-10)",
+    "Sleep_Hours_per_Night",
+    "Motivation_Score",
+    "Focus_Score"
+  ],
+  "categorical_columns": [
+    "Gender",
+    "Department",
+    "Extracurricular_Activities",
+    "Internet_Access_at_Home",
+    "Parent_Education_Level",
+    "Family_Income_Level"
+  ],
+  "numeric_columns": [
+    "Age",
+    "Attendance (%)",
+    "Study_Hours_per_Week",
+    "Participation_Score",
+    "Assignments_Avg",
+    "Quizzes_Avg",
+    "Midterm_Score",
+    "Final_Score",
+    "Projects_Score",
+    "Stress_Level (1-10)",
+    "Sleep_Hours_per_Night",
+    "Motivation_Score",
+    "Focus_Score"
+  ],
+  "classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ]
+}

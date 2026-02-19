@@ -1,0 +1,5 @@
+Attendance (%),Study Hours per Week,Participation Score (0-10),Assignments Avg (0-100),Quizzes Avg (0-100),Midterm Score (0-100),Final Score (0-100),Projects Score (0-100),Prediction,Probabilities,Top SHAP Features,flag,username,timestamp
+75,10,6,70,70,70,70,70,Predicted Grade: D,/teamspace/studios/this_studio/flagged/Probabilities/tmp1zpdx516.json,/teamspace/studios/this_studio/flagged/Top SHAP Features/tmprwm6svn6.json,,,2026-01-24 18:20:00.708833
+75,10,6,70,70,70,70,70,Predicted Grade: D,/teamspace/studios/this_studio/flagged/Probabilities/tmp0cehxbqh.json,/teamspace/studios/this_studio/flagged/Top SHAP Features/tmpgbgkym59.json,,,2026-01-24 18:20:07.648178
+100,40,10,100,100,96,90,100,Predicted Grade: B,/teamspace/studios/this_studio/flagged/Probabilities/tmpab3ls0nn.json,/teamspace/studios/this_studio/flagged/Top SHAP Features/tmp_r69jkoe.json,,,2026-01-24 18:21:23.387433
+99,99,0,0,99,98,76,99,Predicted Grade: C,/teamspace/studios/this_studio/flagged/Probabilities/tmpucikq9fu.json,/teamspace/studios/this_studio/flagged/Top SHAP Features/tmpye6gff3a.json,,,2026-01-24 18:24:05.717671
